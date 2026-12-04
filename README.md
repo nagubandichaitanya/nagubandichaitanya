@@ -7,7 +7,7 @@
 I build practical AI applications and backend systems with Python, FastAPI, PostgreSQL, RAG, MCP, and LLMs.
 
 📍 India · 📧 [nchaitanyalakshmi@gmail.com](mailto:nchaitanyalakshmi@gmail.com)  
-[![GitHub](https://img.shields.io/badge/GitHub-nagubandichaitanya-181717?style=flat&logo=github)](https://github.com/nagubandichaitanya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/nchaitanyalakshmi/) [![GitHub](https://img.shields.io/badge/GitHub-nagubandichaitanya-181717?style=flat&logo=github)](https://github.com/nagubandichaitanya)
 
 </div>
 
@@ -88,8 +88,7 @@ Sree Vani E.M High School · Vijayawada
 
 I am open to opportunities in AI/ML, Python development, and backend engineering.
 
-📧 [nchaitanyalakshmi@gmail.com](mailto:nchaitanyalakshmi@gmail.com)  
-🐙 [github.com/nagubandichaitanya](https://github.com/nagubandichaitanya)
+📧 [Email](mailto:nchaitanyalakshmi@gmail.com) · 💼 [Connect on LinkedIn](https://www.linkedin.com/in/nchaitanyalakshmi/) · 🐙 [GitHub](https://github.com/nagubandichaitanya)
 
 <div align="center">
 
